@@ -1,0 +1,8 @@
+{
+  "name": "Muwafiq Homes Landing Page",
+  "description": "Premium real estate landing page for Kusandi Zakirai Model City investment plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
